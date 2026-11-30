@@ -2,7 +2,7 @@
 html.app-webview #rico { display: none; }
 html.app-view #rico { bottom: calc(182px + env(safe-area-inset-bottom, 0px)); }
 html.app-view #rico.rico-recolhido { bottom: calc(182px + env(safe-area-inset-bottom, 0px)); }
-#rico .rico-fab { display: flex; align-items: center; gap: 8px; width: 64px; height: 64px; padding: 0; border: 2px solid var(--rico-dourado); border-radius: 50%; background: #fff; cursor: pointer; box-shadow: 0 4px 14px rgba(26, 52, 99, .35); overflow: hidden; transition: width .2s ease, border-radius .2s ease, transform .15s ease; }
+#rico .rico-fab { display: flex; align-items: center; gap: 8px; width: 84px; height: 84px; padding: 0; border: 2px solid var(--rico-dourado); border-radius: 50%; background: #fff; cursor: pointer; box-shadow: 0 4px 14px rgba(26, 52, 99, .35); overflow: hidden; transition: width .2s ease, border-radius .2s ease, transform .15s ease; }
 #rico .rico-fab img { display: block; width: 100%; height: 100%; border-radius: 50%; object-fit: contain; transform-origin: 50% 90%; }
 #rico .rico-fab-label { display: none; font-size: 13px; font-weight: 700; color: var(--rico-azul); padding: 0 14px 0 4px; white-space: nowrap; }
 #rico.rico-recolhido { right: 0; bottom: calc(82px + env(safe-area-inset-bottom, 0px)); }
@@ -33,7 +33,7 @@ html.app-view #rico.rico-recolhido { bottom: calc(182px + env(safe-area-inset-bo
 #rico .rico-form { display: flex; gap: 8px; padding: 10px; border-top: 1px solid #cbd5e1; background: #fff; flex-shrink: 0; }
 #rico .rico-in { flex: 1; min-width: 0; height: 44px; padding: 0 12px; border: 1px solid #cbd5e1; border-radius: 999px; font: inherit; font-size: 16px; color: #1e293b; background: #fff; }
 #rico .rico-send { height: 44px; padding: 0 16px; border: 0; border-radius: 999px; background: var(--rico-dourado); color: var(--rico-azul); font: inherit; font-size: 14px; font-weight: 700; cursor: pointer; }
-#rico .rico-balao { position: absolute; right: 76px; bottom: 8px; width: max-content; max-width: 220px; padding: 10px 30px 8px 12px; border: 1px solid #cbd5e1; border-radius: 12px; background: #fff; box-shadow: 0 4px 14px rgba(26, 52, 99, .25); animation: ricoEntraMsg .25s ease-out; }
+#rico .rico-balao { position: absolute; right: 96px; bottom: 12px; width: max-content; max-width: 220px; padding: 10px 30px 8px 12px; border: 1px solid #cbd5e1; border-radius: 12px; background: #fff; box-shadow: 0 4px 14px rgba(26, 52, 99, .25); animation: ricoEntraMsg .25s ease-out; }
 #rico .rico-balao::after { content: ''; position: absolute; right: -7px; bottom: 20px; width: 12px; height: 12px; background: #fff; border-right: 1px solid #cbd5e1; border-top: 1px solid #cbd5e1; transform: rotate(45deg); }
 #rico .rico-balao-t { display: block; padding: 0; border: 0; background: none; font: inherit; font-size: 14px; font-weight: 600; line-height: 1.35; color: var(--rico-azul); text-align: left; cursor: pointer; }
 #rico .rico-balao-x { position: absolute; top: 2px; right: 2px; width: 28px; height: 28px; border: 0; background: none; font-size: 20px; line-height: 1; color: #64748b; cursor: pointer; }
