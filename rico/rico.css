@@ -51,8 +51,6 @@ html.app-view #rico.rico-recolhido { bottom: calc(182px + env(safe-area-inset-bo
 }
 @media (prefers-reduced-motion: no-preference) {
   #rico .rico-fab:hover { transform: scale(1.06); }
-  #rico:not(.rico-open) .rico-fab img { animation: ricoFlutua 3.8s ease-in-out infinite; }
-  #rico .rico-top img { animation: ricoFlutua 4.6s ease-in-out infinite; }
 }
 @media (prefers-reduced-motion: reduce) {
   #rico .rico-panel, #rico .rico-m, #rico .rico-bt, #rico .rico-balao, #rico .rico-typing span, #rico .rico-fab { animation: none !important; transition: none !important; }
