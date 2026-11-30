@@ -610,7 +610,7 @@ function resto() {
   var balaoEl = null, balaoTimer = null;
   function esconderBalao() { if (balaoEl) { balaoEl.remove(); balaoEl = null; } if (balaoTimer) { clearTimeout(balaoTimer); balaoTimer = null; } }
   function mostrarBalao(texto, cb) {
-    if (ls('rico_mudo') === '1' || (raiz && raiz.classList.contains('rico-open'))) return;
+    if (ss('rico_mudo') === '1' || (raiz && raiz.classList.contains('rico-open'))) return;
     esconderBalao();
     balaoEl = el('div', 'rico-balao');
     var t = el('button', 'rico-balao-t'); t.type = 'button'; t.textContent = texto;
@@ -621,13 +621,13 @@ function resto() {
     var x = el('button', 'rico-balao-x'); x.type = 'button'; x.textContent = '×'; x.setAttribute('aria-label', 'Fechar');
     x.addEventListener('click', function () { esconderBalao(); ss('rico_recolhido', '1'); aplicarRecolhido(); });
     var m = el('button', 'rico-balao-m'); m.type = 'button'; m.textContent = 'Silenciar';
-    m.addEventListener('click', function () { ls('rico_mudo', '1'); esconderBalao(); });
+    m.addEventListener('click', function () { ss('rico_mudo', '1'); esconderBalao(); });
     balaoEl.appendChild(t); balaoEl.appendChild(x); balaoEl.appendChild(m);
     raiz.appendChild(balaoEl);
     balaoTimer = setTimeout(esconderBalao, 9000);
   }
   function agendarBalao() {
-    if (ls('rico_mudo') === '1') return;
+    if (ss('rico_mudo') === '1') return;
     var tipo = tipoPagina(), lista = (R.dicas && R.dicas[tipo]) || (R.dicas && R.dicas.default) || [];
     var escolhida = lista.length ? lista[Math.floor(Math.random() * lista.length)] : null;
     setTimeout(function () { if (escolhida) mostrarBalao(escolhida.b, { texto: escolhida.t, link: escolhida.l || null }); else mostrarBalao('Posso ajudar?'); }, 4000);
